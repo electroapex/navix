@@ -9,13 +9,19 @@ class Database {
     {
         if (self::$connection === null) {
             try {
+                $options = [];
+                if (DB_SSL) {
+                    $options[PDO::MYSQL_ATTR_SSL_CA] = true;
+                }
+
                 self::$connection = new PDO(
                     "mysql:host=" . DB_HOST .
                     ";port=" . DB_PORT .
                     ";dbname=" . DB_NAME .
                     ";charset=utf8mb4",
                     DB_USER,
-                    DB_PASS
+                    DB_PASS,
+                    $options
                 );
 
                 self::$connection->setAttribute(
