@@ -1,0 +1,250 @@
+
+/* =========================================
+   NAVIX DESIGN SYSTEM
+   Premium Light & Dark Themes
+========================================= */
+
+/* ---------- SHARED DESIGN TOKENS ---------- */
+
+:root {
+    /* Brand */
+    --brand-primary: #176BFF;
+    --brand-secondary: #39A5FF;
+    --brand-deep: #0750D5;
+    --brand-gradient: linear-gradient(120deg, #42B5FF, #176BFF 55%, #0750D5);
+
+    /* Typography */
+    --font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    --font-size-xs: 0.75rem;
+    --font-size-sm: 0.875rem;
+    --font-size-base: 1rem;
+    --font-size-lg: 1.125rem;
+    --font-size-xl: 1.25rem;
+    --font-size-2xl: 1.5rem;
+    --font-size-3xl: 2rem;
+    --font-size-4xl: 2.75rem;
+    --font-size-hero: clamp(2.8rem, 5.5vw, 5rem);
+
+    /* Spacing */
+    --spacing-1: 0.25rem;
+    --spacing-2: 0.5rem;
+    --spacing-3: 0.75rem;
+    --spacing-4: 1rem;
+    --spacing-5: 1.25rem;
+    --spacing-6: 1.5rem;
+    --spacing-8: 2rem;
+    --spacing-10: 2.5rem;
+    --spacing-12: 3rem;
+    --spacing-16: 4rem;
+    --spacing-20: 5rem;
+
+    /* Shape */
+    --radius-sm: 8px;
+    --radius-md: 14px;
+    --radius-lg: 20px;
+    --radius-xl: 28px;
+    --radius-full: 999px;
+
+    /* Layout */
+    --container-width: 1240px;
+    --header-height: 82px;
+
+    /* Effects */
+    --transition-fast: 180ms ease;
+    --transition-normal: 300ms ease;
+    --transition-slow: 500ms ease;
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+    /* Spacing rhythm (4px / 8px scale) */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 20px;
+    --space-6: 24px;
+    --space-7: 28px;
+    --space-8: 32px;
+    --space-9: 40px;
+    --space-10: 48px;
+    --space-11: 64px;
+    --space-12: 80px;
+
+    /* Typography scale */
+    --font-size-2xs: 0.6875rem;
+    --leading-tight: 1.2;
+    --leading-normal: 1.5;
+    --leading-relaxed: 1.7;
+    --weight-regular: 400;
+    --weight-medium: 600;
+    --weight-semibold: 700;
+    --weight-bold: 800;
+    --tracking-tight: -0.02em;
+    --tracking-normal: 0;
+    --tracking-wide: 0.04em;
+    --measure: 68ch;
+
+    /* Elevation */
+    --shadow-sm: 0 2px 8px rgba(16, 33, 63, 0.06);
+    --shadow-md: 0 8px 24px rgba(16, 33, 63, 0.09);
+    --shadow-lg: 0 18px 45px rgba(16, 33, 63, 0.14);
+    --shadow-focus: 0 0 0 3px rgba(23, 107, 255, 0.25);
+
+    /* Interaction */
+    --focus-ring: 2px solid var(--brand-primary);
+    --focus-ring-offset: 2px;
+    --disabled-opacity: 0.55;
+    --hover-lift: -2px;
+
+    /* Stacking */
+    --z-base: 1;
+    --z-dropdown: 100;
+    --z-header: 200;
+    --z-modal: 300;
+    --z-toast: 400;
+
+    /* Shadows */
+    --shadow-blue: 0 12px 35px rgba(23, 107, 255, 0.20);
+}
+
+/* ---------- LIGHT THEME ---------- */
+
+:root,
+:root[data-theme="light"] {
+    color-scheme: light;
+
+    --color-background: #F4F7FC;
+    --color-surface: #FFFFFF;
+    --color-surface-secondary: #EDF3FC;
+    --color-surface-glass: rgba(255, 255, 255, 0.78);
+
+    --color-text-primary: #10213F;
+    --color-text-secondary: #526581;
+    --color-text-muted: #8291A8;
+    --color-text-inverse: #FFFFFF;
+
+    --color-border: #E1E9F4;
+    --color-border-strong: #CAD8EA;
+
+    --color-primary: #176BFF;
+    --color-primary-hover: #0750D5;
+    --color-primary-light: #E8F1FF;
+
+    --color-success: #159B72;
+    --color-warning: #D99120;
+    --color-danger: #DC4C5A;
+    --color-info: #176BFF;
+    --color-success-soft: #E8F8EE;
+    --color-warning-soft: #FFF4DF;
+    --color-danger-soft: #FDECEC;
+    --color-info-soft: #E8F1FF;
+
+    --color-header: rgba(255, 255, 255, 0.88);
+    --color-card-shadow: 0 12px 40px rgba(24, 54, 96, 0.07);
+
+    /* Compatibility aliases for the older portal-page token names.
+       Aliases reference the global tokens; no competing literal values. */
+    --primary: var(--color-primary);
+    --primary-hover: var(--color-primary-hover);
+    --primary-soft: var(--color-primary-light);
+    --background: var(--color-background);
+    --bg: var(--color-background);
+    --surface: var(--color-surface);
+    --surface-secondary: var(--color-surface-secondary);
+    --text: var(--color-text-primary);
+    --muted: var(--color-text-secondary);
+    --text-primary: var(--color-text-primary);
+    --text-secondary: var(--color-text-secondary);
+    --text-muted: var(--color-text-muted);
+    --border: var(--color-border);
+    --success: var(--color-success);
+    --success-soft: var(--color-success-soft);
+    --warning: var(--color-warning);
+    --warning-soft: var(--color-warning-soft);
+    --danger: var(--color-danger);
+    --danger-soft: var(--color-danger-soft);
+    --shadow: var(--shadow-md);
+    --radius: var(--radius-md);
+    --sidebar-width: 250px;
+
+    --hero-overlay:
+        linear-gradient(
+            90deg,
+            rgba(244, 247, 252, 0.96) 0%,
+            rgba(244, 247, 252, 0.88) 34%,
+            rgba(244, 247, 252, 0.40) 62%,
+            rgba(244, 247, 252, 0.05) 100%
+        );
+}
+
+/* ---------- DARK THEME ---------- */
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+
+    --color-background: #07152B;
+    --color-surface: #0D203D;
+    --color-surface-secondary: #112947;
+    --color-surface-glass: rgba(12, 31, 58, 0.78);
+
+    --color-text-primary: #F4F8FF;
+    --color-text-secondary: #B1C1D8;
+    --color-text-muted: #8195B2;
+    --color-text-inverse: #07152B;
+
+    --color-border: rgba(153, 184, 224, 0.14);
+    --color-border-strong: rgba(153, 184, 224, 0.25);
+
+    --color-primary: #398BFF;
+    --color-primary-hover: #62A6FF;
+    --color-primary-light: #142F55;
+
+    --color-success: #38C99A;
+    --color-warning: #F2B84B;
+    --color-danger: #FF6978;
+    --color-info: #62A6FF;
+    --color-success-soft: #123B32;
+    --color-warning-soft: #3D3018;
+    --color-danger-soft: #411E27;
+    --color-info-soft: #142F55;
+
+    --color-header: rgba(7, 21, 43, 0.88);
+    --color-card-shadow: 0 15px 45px rgba(0, 0, 0, 0.20);
+
+    /* Dark-theme aliases (same names as :root, global values). */
+    --primary: var(--color-primary);
+    --primary-hover: var(--color-primary-hover);
+    --primary-soft: var(--color-primary-light);
+    --background: var(--color-background);
+    --bg: var(--color-background);
+    --surface: var(--color-surface);
+    --surface-secondary: var(--color-surface-secondary);
+    --text: var(--color-text-primary);
+    --muted: var(--color-text-secondary);
+    --text-primary: var(--color-text-primary);
+    --text-secondary: var(--color-text-secondary);
+    --text-muted: var(--color-text-muted);
+    --border: var(--color-border);
+    --success: var(--color-success);
+    --success-soft: var(--color-success-soft);
+    --warning: var(--color-warning);
+    --warning-soft: var(--color-warning-soft);
+    --danger: var(--color-danger);
+    --danger-soft: var(--color-danger-soft);
+    --shadow: var(--shadow-md);
+    --radius: var(--radius-md);
+
+    --hero-overlay:
+        linear-gradient(
+            90deg,
+            rgba(5, 17, 37, 0.97) 0%,
+            rgba(5, 17, 37, 0.89) 34%,
+            rgba(5, 17, 37, 0.43) 62%,
+            rgba(5, 17, 37, 0.08) 100%
+        );
+}
+
+/* ---------- ANIMATION ---------- */
+
+:root {
+    --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+}

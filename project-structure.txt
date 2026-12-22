@@ -1,0 +1,24 @@
+RouteWise/
+  index.php                 landing page
+  api.php                   single API entry point -> app/core/Router.php (routes: app/config/api_routes.php)
+  app/
+    bootstrap.php
+    algorithms/             MinHeap Graph Dijkstra AStar RouteOptimizer
+    config/                 app.php database.php
+    controllers/            Parcel Dispatch Driver Account Fleet Tracking Network Notification Report
+    config/api_routes.php   every API route: roles, method, controller action
+    core/                   Database AppDB BaseDao Auth Request Response
+    dao/                    User RememberToken Driver Vehicle Hub Parcel ParcelEvent Route Delivery RouteStop DriverLocation Notification
+    factories/              DaoFactory
+    helpers/                view.php validation.php portal.php icons.php
+    models/                 User Parcel Route Vehicle Driver
+    services/               Notification Network Parcel Dispatch Tracking Driver Account Fleet Analytics
+  assets/
+    css/                    portal.css fonts.css (+ landing: main.css reset variables layout components utilities, pages/login register)
+    js/                     portal.js maps.js theme.js main.js toast.js dropdown.js pages/*.js algorithms/*.js
+    images/ vendor/ (leaflet, chartjs, fonts)
+  database/                 routewise.sql seed_data.sql
+  frontend/
+    layouts/portal_layout.php
+    components/portal_sidebar.php portal_topbar.php
+    pages/auth/ admin/ dispatcher/ driver/ customer/ shared/

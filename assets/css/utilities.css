@@ -1,0 +1,236 @@
+/* =========================================
+   ROUTEWISE - UTILITY CLASSES
+   File: utilities.css
+   ========================================= */
+
+
+/* ---------- DISPLAY ---------- */
+
+.u-hidden {
+    display: none !important;
+}
+
+.u-block {
+    display: block;
+}
+
+.u-flex {
+    display: flex;
+}
+
+.u-grid {
+    display: grid;
+}
+
+
+/* ---------- FLEX HELPERS ---------- */
+
+.u-flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.u-flex-between {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.u-flex-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.u-flex-wrap {
+    flex-wrap: wrap;
+}
+
+
+/* ---------- TEXT ALIGNMENT ---------- */
+
+.u-text-center {
+    text-align: center;
+}
+
+.u-text-left {
+    text-align: left;
+}
+
+.u-text-right {
+    text-align: right;
+}
+
+
+/* ---------- TEXT COLORS ---------- */
+
+.u-text-primary {
+    color: var(--color-primary);
+}
+
+.u-text-muted {
+    color: var(--color-text-muted);
+}
+
+.u-text-success {
+    color: var(--color-success);
+}
+
+.u-text-danger {
+    color: var(--color-danger);
+}
+
+.u-text-warning {
+    color: var(--color-warning);
+}
+
+
+/* ---------- FONT WEIGHT ---------- */
+
+.u-font-medium {
+    font-weight: var(--font-weight-medium);
+}
+
+.u-font-semibold {
+    font-weight: var(--font-weight-semibold);
+}
+
+.u-font-bold {
+    font-weight: var(--font-weight-bold);
+}
+
+
+/* ---------- SPACING ---------- */
+
+.u-mt-1 {
+    margin-top: var(--spacing-1);
+}
+
+.u-mt-2 {
+    margin-top: var(--spacing-2);
+}
+
+.u-mt-4 {
+    margin-top: var(--spacing-4);
+}
+
+.u-mt-6 {
+    margin-top: var(--spacing-6);
+}
+
+.u-mb-2 {
+    margin-bottom: var(--spacing-2);
+}
+
+.u-mb-4 {
+    margin-bottom: var(--spacing-4);
+}
+
+.u-mb-6 {
+    margin-bottom: var(--spacing-6);
+}
+
+
+/* ---------- WIDTH ---------- */
+
+.u-width-full {
+    width: 100%;
+}
+
+.u-width-auto {
+    width: auto;
+}
+
+
+/* ---------- BORDER ---------- */
+
+.u-border {
+    border: 1px solid var(--color-border);
+}
+
+.u-border-none {
+    border: none;
+}
+
+
+/* ---------- BORDER RADIUS ---------- */
+
+.u-rounded-sm {
+    border-radius: var(--radius-sm);
+}
+
+.u-rounded-md {
+    border-radius: var(--radius-md);
+}
+
+.u-rounded-lg {
+    border-radius: var(--radius-lg);
+}
+
+.u-rounded-xl {
+    border-radius: var(--radius-xl);
+}
+
+.u-rounded-full {
+    border-radius: var(--radius-full);
+}
+
+
+/* ---------- BACKGROUNDS ---------- */
+
+.u-bg-white {
+    background-color: var(--color-surface);
+}
+
+.u-bg-primary {
+    background-color: var(--color-primary);
+}
+
+.u-bg-light {
+    background-color: var(--color-surface-secondary);
+}
+
+
+/* ---------- SHADOW ---------- */
+
+.u-shadow-sm {
+    box-shadow: var(--shadow-sm);
+}
+
+.u-shadow-md {
+    box-shadow: var(--shadow-md);
+}
+
+.u-shadow-lg {
+    box-shadow: var(--shadow-lg);
+}
+
+
+/* ---------- INTERACTION ---------- */
+
+.u-pointer {
+    cursor: pointer;
+}
+
+.u-transition {
+    transition: all var(--transition-normal);
+}
+
+
+/* ---------- RESPONSIVE HELPERS ---------- */
+
+@media (max-width: 768px) {
+
+    .u-desktop-only {
+        display: none !important;
+    }
+
+}
+
+@media (min-width: 769px) {
+
+    .u-mobile-only {
+        display: none !important;
+    }
+
+}
